@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">silike</string>
+    <string name="error_host_start">silike 无法启动本地宿主，请关闭其他应用后重试。</string>
+    <string name="error_renderer">系统内存不足，silike 已重新启动。</string>
+    <string name="version_unknown">版本未知</string>
+    <string name="handoff_title">正在浏览器中打开 silike</string>
+    <string name="handoff_body">这台设备的内置 WebView（%1$s）版本较旧，还不能在应用内直接运行 silike：它无法为页面提供运行时所需的跨源隔离环境。silike 的本地宿主仍在这里运行，并已在浏览器中打开同一个页面。在应用商店更新 Android System WebView 后，即可恢复应用内运行。</string>
+    <string name="handoff_open">再次在浏览器中打开</string>
+    <string name="handoff_no_browser">没有找到可用的浏览器。请安装 Chrome 后打开 %1$s</string>
+    <string name="host_channel_name">本地宿主</string>
+    <string name="host_notification_title">silike</string>
+    <string name="host_notification_text">silike 正在浏览器中运行，点按返回应用。</string>
+</resources>

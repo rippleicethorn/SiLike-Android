@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="theme-color" content="#08090c">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="silike">
+  <title>silike</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+  <link rel="apple-touch-icon" href="icon-180.png">
+  <link rel="stylesheet" href="silike.css">
+  <script type="module" src="silike.js"></script>
+</head>
+<body>
+  <main id="device">
+    <section id="preparation" aria-label="Starting silike">
+      <div class="preparation-mark" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="preparation-status">
+        <p id="preparation-stage" role="status"></p>
+        <progress id="preparation-meter" aria-label="System download" hidden></progress>
+        <p id="preparation-bytes" hidden></p>
+        <button id="prepare-retry" type="button" hidden>Retry</button>
+        <button id="prepare-start" type="button" hidden>Start</button>
+      </div>
+    </section>
+    <section id="launcher" aria-label="Home" hidden>
+      <div id="home-layers">
+        <canvas id="home-behind"></canvas>
+        <canvas id="home-glass"></canvas>
+        <canvas id="home-front"></canvas>
+      </div>
+      <div id="home-dim"></div>
+      <ul id="installed" aria-label="Installed apps"></ul>
+      <p id="empty" hidden></p>
+    </section>
+    <div id="card" hidden>
+      <canvas id="card-icon" aria-hidden="true"></canvas>
+      <div id="card-fill"></div>
+      <canvas id="screen" width="390" height="844" aria-label="App screen" hidden></canvas>
+      <canvas id="gpu-screen" width="390" height="844" aria-label="App screen" hidden></canvas>
+      <button id="leave" type="button" aria-label="Leave app" hidden><i></i></button>
+    </div>
+    <div id="alert" role="alertdialog" aria-modal="true" aria-labelledby="alert-title" aria-describedby="alert-text" hidden>
+      <div class="pane">
+        <h2 id="alert-title"></h2>
+        <p id="alert-text"></p>
+        <div class="actions">
+          <button id="alert-cancel" type="button"></button>
+          <button id="alert-confirm" type="button"></button>
+        </div>
+      </div>
+    </div>
+    <p id="status" role="status"></p>
+  </main>
+  <input id="ipa" type="file" accept=".ipa" aria-label="Install an IPA" hidden disabled>
+</body>
+</html>

@@ -1,0 +1,15 @@
+The files in this directory are the silike web shell and system resources served by https://run.silike.app/.
+The shell files (silike.js, home.js, glass.js, gpu.js, media.js, storage.js, icons.js, preparation.js,
+prepare_image.js, resume_image.js, silike.css, icons and manifest) carry "SPDX-License-Identifier: Apache-2.0"
+in their headers; index.html is the served document with the Cloudflare analytics beacon removed.
+
+Local modifications (this Android port):
+- gpu.js: declaredBindings(wgsl, entryName, visibility) now selects only the bindings of the entry point's
+  own call chain (naga reuses @group/@binding numbers between entry points of one module).
+- silike.js: repairIpa() rewrites zero-length DEFLATE entries as STORED on install (the runtime's inflate
+  rejects them with "damaged deflate data (error 8)").
+
+Everything else is bundled offline: prepared.json, samples.json, samples/*.ipa, the 40 root-image parts
+(167 MB system image) and runtime/<id>/ (silike-runtime.js/.wasm, worker scripts, shader compilers).
+Those system files are the silike project's own work, not Apple code; they are redistributed here unmodified.
+Refresh the shell files with tools/fetch-shell-assets.ps1 (it does not touch the bundled binaries).

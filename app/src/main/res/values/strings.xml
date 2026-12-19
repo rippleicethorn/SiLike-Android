@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">silike</string>
+    <string name="error_host_start">silike could not start its local host. Close other apps and try again.</string>
+    <string name="error_renderer">silike restarted after the system ran out of memory.</string>
+    <string name="version_unknown">unknown version</string>
+    <string name="handoff_title">Opening silike in your browser</string>
+    <string name="handoff_body">This device\'s built-in WebView (%1$s) is too old to run silike inside the app: it cannot give the page the cross-origin isolated context the runtime needs. silike keeps its local host running here and opens the same page in your browser. Update Android System WebView from Google Play to run silike inside the app again.</string>
+    <string name="handoff_open">Open in browser again</string>
+    <string name="handoff_no_browser">No browser is installed. Install Chrome, then open %1$s</string>
+    <string name="host_channel_name">Local host</string>
+    <string name="host_notification_title">silike</string>
+    <string name="host_notification_text">silike is running in your browser. Tap to return.</string>
+</resources>
