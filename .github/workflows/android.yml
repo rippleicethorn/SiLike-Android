@@ -40,6 +40,12 @@ jobs:
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v6
 
+      - name: Prepare Gradle wrapper
+        run: |
+          # Windows checkouts may lose the executable bit or gain CRLF
+          sed -i 's/\r$//' gradlew
+          chmod +x gradlew
+
       - name: Unit tests
         run: ./gradlew :app:testDebugUnitTest --no-daemon --stacktrace
 
